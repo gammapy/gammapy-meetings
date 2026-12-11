@@ -24,6 +24,7 @@ Attendees:
 # Automatic activity report
 
 ### PRs opened last week (less than 8 days ago): 
+* [#7163](https://github.com/gammapy/gammapy/pull/7163) Fix region_circle_to_ellipse using radius instead of diameter - None
 * [#7158](https://github.com/gammapy/gammapy/pull/7158) Replace the current sonarqube workflow per PR with a scheduled one - Daniel Morcuende
 * [#7157](https://github.com/gammapy/gammapy/pull/7157) Clarify scale_to_local_density - Júlia Mamprim
 * [#7153](https://github.com/gammapy/gammapy/pull/7153) Minor docs fixes - Kirsty Feijen
@@ -59,4 +60,4 @@ Attendees:
 * [#7134](https://github.com/gammapy/gammapy/issues/7134) PIG 33: implement registry and definition validator - Régis Terrier
 * [#7133](https://github.com/gammapy/gammapy/issues/7133) Implement PIG 33 - Régis Terrier
 
- report created at 11/12/2026, 13:05:26
+ report created at 11/12/2026, 17:39:14
