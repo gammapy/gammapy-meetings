@@ -7,15 +7,16 @@ Attendees:
 # Agenda
 ## General information
 
-## [Open issues](https://github.com/gammapy/gammapy/issues)
+- On-going effort to determine coverage of CTAO use cases in view of the SAT release validation
+  - A first survey has been performed listing a number of covered use cases and a few missing cases (mostly around pulsars/periodicity)
+  - the effort will be continued to reach a release during Q1 of 2027
+- Definition of to roadmap to v2.3
+  - Effort is underway. A meeting early January to decide on the missing things.
+- Discussion on a possible early v2.3 release to cover all issues found by agents recently as well as cover the major elements of projects such as PIG 33
+  - SAT release could be based on the v2.3 provided it is released early enough. Validation effort is underway, it only requires updating from 2.2 to 2.3.
+  - Prioritization must be finely made to determine was has to be part of 2.3 and what can come later
+  - to be decided early January  
 
-## [Bugs](https://github.com/orgs/gammapy/projects/36)
-
-## [Documentation](https://github.com/orgs/gammapy/projects/27/views/2)
-
-## [DevOps](https://github.com/orgs/gammapy/projects/31/views/1)
-
-## Validation & benchmark
 
 ## Ongoing projects
 
